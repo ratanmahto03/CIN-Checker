@@ -1,0 +1,22 @@
+/* Custom styles & Print Report rules for FileSure CIN & LLPIN Checker */
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .print-break {
+    page-break-inside: avoid;
+  }
+  table {
+    font-size: 11px !important;
+  }
+}
+
+.drop-active {
+  border-color: #4f46e5 !important;
+  background-color: #eef2ff !important;
+}
